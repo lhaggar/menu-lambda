@@ -107,7 +107,7 @@ const SECTIONS = [
     '#B85C38',
   ),
   dynamicTitleSection(
-    /^\s*VEGGIE\s+(?:TART|COBBLER)\s*$/i,
+    /^\s*(?:VEGGIE\s+(?:TART|COBBLER)|SOMETHING\s+FLAKIE)\s*$/i,
     'Veggie Tart',
     '#008575',
   ),
@@ -128,7 +128,11 @@ const SECTIONS = [
     'Black History Month',
     '#9C4A1A',
   ),
-  dynamicTitleSection(/^\s*JUST\s+JERK\s*$/i, 'Just Jerk', '#9C4A1A'),
+  dynamicTitleSection(
+    /^\s*(?:JUST\s+JERK|ALTHEA(?:'|’)S\s+JERK\s+CHICKEN)\s*$/i,
+    'Just Jerk',
+    '#9C4A1A',
+  ),
   dynamicTitleSection(
     /^\s*ALTHEA\s+QUEEN\s+OF\s+THE\s+CARNIVAL\s*$/i,
     'Althea Queen of the Carnival',
@@ -212,13 +216,22 @@ const SECTIONS = [
     '#9C4A1A',
   ),
   dynamicTitleSection(/^\s*BRITISH\s+ROAST\s*$/i, 'British Roast', '#9C4A1A'),
+  dynamicTitleSection(
+    /^\s*CHRISTMAS\s+LUNCH\s*$/i,
+    'Christmas Lunch',
+    '#9C4A1A',
+  ),
   dynamicTitleSection(/^\s*FRENCH\s+BISTRO\s*$/i, 'French Bistro', '#3360ff'),
   dynamicTitleSection(
     /^\s*TURKISH\s+LAHMA(?:CUN|UNAN)\s*$/i,
     'Turkish Lahmacun',
     '#7E57C2',
   ),
-  dynamicTitleSection(/^\s*(?:CLASSIC\s+)?ITALIAN\s*$/i, 'Italian', '#B85C38'),
+  dynamicTitleSection(
+    /^\s*(?:(?:CLASSIC\s+)?ITALIAN|ITALIAN\s+COMFORT)\s*$/i,
+    'Italian',
+    '#B85C38',
+  ),
   dynamicTitleSection(
     /^\s*FRIES\s+GONE\s+WILD\s*-\s*LOADED\s+FRIES\s*$/i,
     'Fries Gone Wild - Loaded Fries',
@@ -314,6 +327,22 @@ const SECTIONS = [
   ),
   dynamicTitleSection(/^\s*THANKSGIVING\s*$/i, 'Thanksgiving', '#9C4A1A'),
   dynamicTitleSection(
+    /^\s*BEEF\s+BOURGUIGNON\s*$/i,
+    'Beef Bourguignon',
+    '#5C6BC0',
+  ),
+  dynamicTitleSection(/^\s*MO(?:N)?GOLIAN\s*$/i, 'Mogolian', '#C2185B'),
+  {
+    matcher: /^\s*IVAN\s+TISDALL-DOWNES\s+POP(?:-|\s+)UP\s*$/i,
+    displayName: 'Ivan Tisdall-Downes Pop-up',
+    formatTitle: line =>
+      titleCaseMatchedTitle(line).replace(
+        /\bTisdall-downes\b/,
+        'Tisdall-Downes',
+      ),
+    color: '#3360ff',
+  },
+  dynamicTitleSection(
     /^\s*DI(?:V)?WALI\s+TAKE\s*OVER\s*$/i,
     'Diwali Take Over',
     '#F57C00',
@@ -398,7 +427,7 @@ const SECTIONS = [
     '#009688',
   ),
   dynamicTitleSection(
-    /^\s*VEGETARIAN(?:\s+(?:STATION|COUNTER|DELIGHT|ON\s+14))?\s*$/i,
+    /^\s*(?:VEGETARIAN(?:\s+(?:STATION|COUNTER|DELIGHT|ON\s+14))?|VEGGIE\s+OPTION)\s*$/i,
     'Vegetarian Station',
     '#008575',
   ),
