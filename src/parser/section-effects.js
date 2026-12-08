@@ -27,8 +27,7 @@ const effectsMap = [
 ];
 
 const addSectionEffects = section => {
-  // Flatten all body text, subsection keys and values into a single string for searching.
-  const text = flattenSubsections(section);
+  const text = `${section.title} ${flattenSubsections(section)}`;
   return effectsMap.reduce((acc, { matcher, applyEffect }) => {
     // Apply each matched effect
     if (matcher.test(text)) {
