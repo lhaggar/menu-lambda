@@ -97,7 +97,7 @@ const SECTIONS = [
     '#5a8ed5',
   ),
   dynamicTitleSection(
-    /^\s*(?:(?:BIG\s+BOY|MEXICAN|VEGGIE)\s+BURRIT{1,2}O|MEXICAN)\s*$/i,
+    /^\s*(?:(?:BIG\s+BOY|MEXICAN|VEGGIE)\s+BURRIT{1,2}O|MEXICAN|FRIDAY\s*-\s*MEX)\s*$/i,
     'Big Boy Burrito',
     '#795548',
   ),
@@ -205,7 +205,7 @@ const SECTIONS = [
     '#5C6BC0',
   ),
   dynamicTitleSection(
-    /^\s*(?:VEGGIE|ASIAN)\s+NOODLE\s+BOWL\s*$/i,
+    /^\s*(?:(?:VEGGIE|ASIAN)\s+NOODLE\s+BOWL|AUBERGINE\s+NOODLES)\s*$/i,
     'Noodle Bowl',
     '#008575',
   ),
@@ -221,7 +221,11 @@ const SECTIONS = [
     'Christmas Lunch',
     '#9C4A1A',
   ),
-  dynamicTitleSection(/^\s*FRENCH\s+BISTRO\s*$/i, 'French Bistro', '#3360ff'),
+  dynamicTitleSection(
+    /^\s*(?:FRENCH|BRITISH)\s+BISTRO\s*$/i,
+    'French Bistro',
+    '#3360ff',
+  ),
   dynamicTitleSection(
     /^\s*TURKISH\s+LAHMA(?:CUN|UNAN)\s*$/i,
     'Turkish Lahmacun',
@@ -233,7 +237,7 @@ const SECTIONS = [
     '#B85C38',
   ),
   dynamicTitleSection(
-    /^\s*FRIES\s+GONE\s+WILD\s*-\s*LOADED\s+FRIES\s*$/i,
+    /^\s*(?:FRIES\s+GONE\s+WILD\s*-\s*LOADED\s+FRIES|POUTINE\s+FRIES)\s*$/i,
     'Fries Gone Wild - Loaded Fries',
     '#6C8EBF',
   ),
@@ -262,7 +266,11 @@ const SECTIONS = [
     formatTitle: line => titleCaseMatchedTitle(line).replace(/\bBbq\b/, 'BBQ'),
     color: '#43A047',
   },
-  dynamicTitleSection(/^\s*KATSU\s+TIME\s*$/i, 'Katsu Time', '#C2185B'),
+  dynamicTitleSection(
+    /^\s*(?:KATSU\s+TIME|TOFU\s+KA(?:TS|ST)U)\s*$/i,
+    'Katsu Time',
+    '#C2185B',
+  ),
   dynamicTitleSection(/^\s*QUESADILLA\s*$/i, 'Quesadilla', '#E67E22'),
   dynamicTitleSection(
     /^\s*(?:JAPANESE|ASIAN)\s+RICE\s+BOWL\s*$/i,
