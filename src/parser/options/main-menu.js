@@ -97,7 +97,7 @@ const SECTIONS = [
     '#5a8ed5',
   ),
   dynamicTitleSection(
-    /^\s*(?:(?:BIG\s+BOY|MEXICAN|VEGGIE)\s+BURRIT{1,2}O|MEXICAN|FRIDAY\s*-\s*MEX)\s*$/i,
+    /^\s*(?:(?:BIG\s+BOY|MEXICAN|VEGGIE)\s+BURRIT{1,2}O|MEXICAN|FRIDAY\s*-\s*MEX|WRAP\s+IT)\s*$/i,
     'Big Boy Burrito',
     '#795548',
   ),
@@ -138,7 +138,11 @@ const SECTIONS = [
     'Althea Queen of the Carnival',
     '#9C4A1A',
   ),
-  dynamicTitleSection(/^\s*GNOCCHI\s+BAR\s*$/i, 'Gnocchi Bar', '#C7990F'),
+  dynamicTitleSection(
+    /^\s*(?:GNOCCHI\s+BAR|SUPER\s+GREEN\s+G[NH]OCCHI)\s*$/i,
+    'Gnocchi Bar',
+    '#C7990F',
+  ),
   dynamicTitleSection(
     /^\s*DUCKING\s+DELICIOUS\s*$/i,
     'Ducking Delicious',
@@ -180,7 +184,7 @@ const SECTIONS = [
     '#046051',
   ),
   dynamicTitleSection(
-    /^\s*(?:FOR\s+GREEK\s+SAKE|GO\s+GREEK)\s*$/i,
+    /^\s*(?:FOR\s+GREEK\s+SAKE|GO\s+GREEK|GREEK\s+PORK)\s*$/i,
     'For Greek Sake',
     '#3360ff',
   ),
@@ -321,7 +325,11 @@ const SECTIONS = [
   dynamicTitleSection(/^\s*WOK\s+IT\s+UP\s*$/i, 'Wok It Up', '#C2185B'),
   dynamicTitleSection(/^\s*CHICKEN\s+ADOBO\s*$/i, 'Chicken Adobo', '#C2185B'),
   dynamicTitleSection(/^\s*BAO\s+BUNS\s*$/i, 'Bao Buns', '#C2185B'),
-  dynamicTitleSection(/^\s*CHICKEN\s+STEW\s*$/i, 'Chicken Stew', '#5C6BC0'),
+  dynamicTitleSection(
+    /^\s*(?:CHICKEN\s+STEW|STEWED\s+CHICKEN)\s*$/i,
+    'Chicken Stew',
+    '#5C6BC0',
+  ),
   dynamicTitleSection(
     /^\s*BUTTERBEAN\s+STEW\s*$/i,
     'Butterbean Stew',
@@ -339,6 +347,7 @@ const SECTIONS = [
     'Beef Bourguignon',
     '#5C6BC0',
   ),
+  dynamicTitleSection(/^\s*BEEF\s+RAG[UÙ]\s*$/i, 'Beef Ragu', '#B85C38'),
   dynamicTitleSection(/^\s*MO(?:N)?GOLIAN\s*$/i, 'Mogolian', '#C2185B'),
   {
     matcher: /^\s*IVAN\s+TISDALL-DOWNES\s+POP(?:-|\s+)UP\s*$/i,
@@ -466,7 +475,7 @@ const SECTIONS = [
     '#5C6BC0',
   ),
   dynamicTitleSection(
-    /^\s*(?:[a-z0-9&'’.-][a-z0-9&'’.\-\s]*BURGERS?|REMEM(?:E)?BER\s+THE\s+BURGER\s+OF\s+NOVEMBER)\s*$/i,
+    /^\s*(?:(?:[a-z0-9&'’.-][a-z0-9&'’.\-\s]*)?BURGERS?|REMEM(?:E)?BER\s+THE\s+BURGER\s+OF\s+NOVEMBER)\s*$/i,
     'Burger',
     '#6C8EBF',
   ),
